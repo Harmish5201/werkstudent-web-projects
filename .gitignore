@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.env
+.env.*
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.pdf
+*.bak
